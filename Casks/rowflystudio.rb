@@ -7,7 +7,7 @@ cask "rowflystudio" do
   desc "Editor for Rowfly scenic rowing routes, with the route command line tools"
   homepage "https://github.com/thomaswinkler/homebrew-rowflystudio"
 
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
   depends_on arch: :arm64
 
   app "RowflyStudio.app"

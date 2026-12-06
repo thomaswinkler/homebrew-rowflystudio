@@ -1,6 +1,6 @@
 cask "rowflystudio" do
-  version "1.0-2612051507"
-  sha256 "1ff008f938b0a5917ac0504f64434aae1fc1c5cdc28fcaa37e9918e6298a4ffe"
+  version "1.1-2612061049"
+  sha256 "bd3d30af0a25cf8681736dd4e7c12efb64e990b1eddf7f96374e70d92853df32"
 
   url "https://github.com/thomaswinkler/homebrew-rowflystudio/releases/download/studio-#{version}/RowflyStudio-#{version}.zip"
   name "RowflyStudio"
@@ -19,6 +19,8 @@ cask "rowflystudio" do
   binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-bridge-spans"
   binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-landmarks"
   binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-waterway-line"
+  binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-doctor"
+  binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-boat-path"
 
   zap trash: [
     "~/Library/Caches/RowflyStudio",

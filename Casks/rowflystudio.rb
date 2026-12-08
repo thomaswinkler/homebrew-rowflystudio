@@ -1,6 +1,6 @@
 cask "rowflystudio" do
-  version "1.3-2612071102"
-  sha256 "cfcac2b400acc1932d2184ba0269fa1e93989fc0861b438dd3427c6ca1c02b18"
+  version "1.5-2612082114"
+  sha256 "304d8e4f7c2040957a17f61ef9b7218939f35921efddc5a2a4dc66283d546862"
 
   url "https://github.com/thomaswinkler/homebrew-rowflystudio/releases/download/studio-#{version}/RowflyStudio-#{version}.zip"
   name "RowflyStudio"
@@ -9,11 +9,11 @@ cask "rowflystudio" do
 
   depends_on macos: :sequoia
   depends_on arch: :arm64
+  depends_on formula: "osmium-tool"
 
   app "RowflyStudio.app"
   binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-route"
   binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-looks"
-  binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-prefill"
   binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-region-data"
   binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-bridge-clearance"
   binary "#{appdir}/RowflyStudio.app/Contents/Resources/bin/rowfly-bridge-spans"

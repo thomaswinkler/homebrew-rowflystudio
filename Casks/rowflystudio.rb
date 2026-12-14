@@ -1,6 +1,6 @@
 cask "rowflystudio" do
-  version "1.5-2612082114"
-  sha256 "304d8e4f7c2040957a17f61ef9b7218939f35921efddc5a2a4dc66283d546862"
+  version "1.6-2612141131"
+  sha256 "6b8ea6e4b9d2302ec11e02bee2f339a285daf6f5b479daaf58397e490baf0fe8"
 
   url "https://github.com/thomaswinkler/homebrew-rowflystudio/releases/download/studio-#{version}/RowflyStudio-#{version}.zip"
   name "RowflyStudio"
